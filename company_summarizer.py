@@ -5,10 +5,10 @@ from bs4 import BeautifulSoup
 import time
 import logging
 from datetime import datetime
-from typing import List, Dict, Optional
+from typing import List, Dict
 import json
 import re
-from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
+from transformers import pipeline
 import torch
 
 # Configure logging
