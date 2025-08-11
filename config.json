@@ -1,0 +1,19 @@
+{
+    "google_credentials_file": "credentials.json",
+    "spreadsheet_name": "Company List",
+    "input_sheet": "Companies",
+    "output_sheet": "Summaries",
+    "company_column": "Company Name",
+    "summarization_model": "facebook/bart-large-cnn",
+    "fallback_models": [
+        "sshleifer/distilbart-cnn-12-6",
+        "t5-small",
+        "google/pegasus-xsum"
+    ],
+    "batch_size": 10,
+    "delay_between_requests": 1,
+    "max_summary_length": 150,
+    "min_summary_length": 50,
+    "include_web_search": true,
+    "use_gpu": true
+}

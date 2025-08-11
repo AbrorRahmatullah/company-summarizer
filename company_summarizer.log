@@ -1,0 +1,470 @@
+2025-08-11 13:40:59,150 - INFO - Google Sheets API initialized successfully
+2025-08-11 13:40:59,151 - INFO - Using CPU for model inference
+2025-08-11 13:40:59,152 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 13:41:00,491 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-11 13:44:20,508 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 13:44:20,510 - INFO - Starting Company Summarizer
+2025-08-11 13:44:21,648 - ERROR - Failed to read companies from sheet: 
+2025-08-11 13:44:21,650 - ERROR - Fatal error in main process: 
+2025-08-11 13:44:21,650 - ERROR - Application failed: 
+2025-08-11 14:05:37,157 - ERROR - Spreadsheet 'Company List' not found or not accessible
+2025-08-11 14:05:37,160 - INFO - Please ensure:
+2025-08-11 14:05:37,160 - INFO - 1. Spreadsheet name is correct in config.json
+2025-08-11 14:05:37,161 - INFO - 2. Sheet is shared with service account email (found in credentials.json)
+2025-08-11 14:05:37,162 - INFO - 3. Service account has edit permissions
+2025-08-11 14:05:37,162 - ERROR - Failed to initialize Google Sheets API: 
+2025-08-11 14:05:37,164 - ERROR - Application failed: 
+2025-08-11 14:09:04,313 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:09:04,596 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:09:04,597 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:09:04,882 - INFO -   - Sheet1
+2025-08-11 14:09:04,882 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:09:04,883 - INFO - Using CPU for model inference
+2025-08-11 14:09:04,883 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:09:11,868 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:09:11,869 - INFO - Starting Company Summarizer
+2025-08-11 14:09:13,332 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:09:13,332 - INFO - Available worksheets:
+2025-08-11 14:09:13,632 - INFO -   - Sheet1
+2025-08-11 14:09:13,939 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:09:14,348 - WARNING - No data found in first column
+2025-08-11 14:09:14,350 - INFO - Starting to process 0 companies
+2025-08-11 14:09:17,602 - INFO - Written 0 summaries to sheet
+2025-08-11 14:09:17,602 - INFO - Completed! Successfully processed 0/0 companies
+2025-08-11 14:10:32,406 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:10:32,791 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:10:32,792 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:10:33,206 - INFO -   - Sheet1
+2025-08-11 14:10:33,207 - INFO -   - Summaries
+2025-08-11 14:10:33,207 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:10:33,208 - INFO - Using CPU for model inference
+2025-08-11 14:10:33,208 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:10:37,404 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:10:37,405 - INFO - Starting Company Summarizer
+2025-08-11 14:10:38,949 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:10:38,950 - INFO - Available worksheets:
+2025-08-11 14:10:39,271 - INFO -   - Sheet1
+2025-08-11 14:10:39,272 - INFO -   - Summaries
+2025-08-11 14:10:39,616 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:10:39,981 - INFO - Read 1 companies from sheet
+2025-08-11 14:10:39,982 - INFO - Sample companies: ['Astra International']
+2025-08-11 14:10:39,983 - INFO - Starting to process 1 companies
+2025-08-11 14:10:39,984 - INFO - Processing 1/1: Astra International
+2025-08-11 14:10:39,984 - INFO - Retrieved template info for Astra International
+2025-08-11 14:10:52,780 - INFO - Generated summary for Astra International
+2025-08-11 14:10:56,640 - INFO - Written 1 summaries to sheet
+2025-08-11 14:10:56,641 - INFO - Completed! Successfully processed 1/1 companies
+2025-08-11 14:15:33,434 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:15:33,761 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:15:33,762 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:15:34,089 - INFO -   - Sheet1
+2025-08-11 14:15:34,091 - INFO -   - Summaries
+2025-08-11 14:15:34,092 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:15:34,092 - INFO - Using CPU for model inference
+2025-08-11 14:15:34,093 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:15:39,109 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:15:39,110 - INFO - Starting Company Summarizer
+2025-08-11 14:15:40,606 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:15:40,608 - INFO - Available worksheets:
+2025-08-11 14:15:41,019 - INFO -   - Sheet1
+2025-08-11 14:15:41,021 - INFO -   - Summaries
+2025-08-11 14:15:41,357 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:15:41,735 - INFO - Read 2 companies from sheet
+2025-08-11 14:15:41,736 - INFO - Sample companies: ['Astra International', 'Triputra']
+2025-08-11 14:15:41,737 - INFO - Starting to process 2 companies
+2025-08-11 14:15:41,738 - INFO - Processing 1/2: Astra International
+2025-08-11 14:15:41,738 - INFO - Retrieved template info for Astra International
+2025-08-11 14:15:52,028 - INFO - Generated summary for Astra International
+2025-08-11 14:15:53,030 - INFO - Processing 2/2: Triputra
+2025-08-11 14:15:53,031 - INFO - Retrieved template info for Triputra
+2025-08-11 14:16:00,864 - INFO - Generated summary for Triputra
+2025-08-11 14:16:04,637 - INFO - Written 2 summaries to sheet
+2025-08-11 14:16:04,637 - INFO - Completed! Successfully processed 2/2 companies
+2025-08-11 14:17:09,020 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:17:09,394 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:17:09,395 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:17:09,800 - INFO -   - Sheet1
+2025-08-11 14:17:09,800 - INFO -   - Summaries
+2025-08-11 14:17:09,801 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:17:09,801 - INFO - Using CPU for model inference
+2025-08-11 14:17:09,802 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:17:14,553 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:17:14,554 - INFO - Starting Company Summarizer
+2025-08-11 14:17:16,255 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:17:16,255 - INFO - Available worksheets:
+2025-08-11 14:17:16,659 - INFO -   - Sheet1
+2025-08-11 14:17:16,660 - INFO -   - Summaries
+2025-08-11 14:17:16,971 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:17:17,302 - INFO - Read 3 companies from sheet
+2025-08-11 14:17:17,303 - INFO - Sample companies: ['Astra International', 'Triputra', 'Multipolar Technology']
+2025-08-11 14:17:17,303 - INFO - Starting to process 3 companies
+2025-08-11 14:17:17,304 - INFO - Processing 1/3: Astra International
+2025-08-11 14:17:17,304 - INFO - Retrieved template info for Astra International
+2025-08-11 14:17:25,983 - INFO - Generated summary for Astra International
+2025-08-11 14:17:26,989 - INFO - Processing 2/3: Triputra
+2025-08-11 14:17:26,989 - INFO - Retrieved template info for Triputra
+2025-08-11 14:17:34,892 - INFO - Generated summary for Triputra
+2025-08-11 14:17:35,902 - INFO - Processing 3/3: Multipolar Technology
+2025-08-11 14:17:35,903 - INFO - Retrieved template info for Multipolar Technology
+2025-08-11 14:17:44,056 - INFO - Generated summary for Multipolar Technology
+2025-08-11 14:17:47,942 - INFO - Written 3 summaries to sheet
+2025-08-11 14:17:47,943 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 14:19:23,721 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:19:24,050 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:19:24,051 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:19:24,458 - INFO -   - Sheet1
+2025-08-11 14:19:24,459 - INFO -   - Summaries
+2025-08-11 14:19:24,460 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:19:24,460 - INFO - Using CPU for model inference
+2025-08-11 14:19:24,461 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:19:28,410 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:19:28,411 - INFO - Starting Company Summarizer
+2025-08-11 14:19:29,991 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:19:29,992 - INFO - Available worksheets:
+2025-08-11 14:19:30,304 - INFO -   - Sheet1
+2025-08-11 14:19:30,304 - INFO -   - Summaries
+2025-08-11 14:19:30,705 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:19:31,039 - INFO - Read 3 companies from sheet
+2025-08-11 14:19:31,039 - INFO - Sample companies: ['Apple Inc', 'Microsoft Corp', 'Google LLC']
+2025-08-11 14:19:31,040 - INFO - Starting to process 3 companies
+2025-08-11 14:19:31,040 - INFO - Processing 1/3: Apple Inc
+2025-08-11 14:19:31,040 - INFO - Retrieved template info for Apple Inc
+2025-08-11 14:19:39,500 - INFO - Generated summary for Apple Inc
+2025-08-11 14:19:40,507 - INFO - Processing 2/3: Microsoft Corp
+2025-08-11 14:19:40,508 - INFO - Retrieved template info for Microsoft Corp
+2025-08-11 14:19:48,500 - INFO - Generated summary for Microsoft Corp
+2025-08-11 14:19:49,502 - INFO - Processing 3/3: Google LLC
+2025-08-11 14:19:49,503 - INFO - Retrieved template info for Google LLC
+2025-08-11 14:19:57,687 - INFO - Generated summary for Google LLC
+2025-08-11 14:20:01,519 - INFO - Written 3 summaries to sheet
+2025-08-11 14:20:01,520 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 14:35:35,676 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:35:36,054 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:35:36,055 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:35:36,451 - INFO -   - Sheet1
+2025-08-11 14:35:36,452 - INFO -   - Summaries
+2025-08-11 14:35:36,452 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:35:36,453 - INFO - Using CPU for model inference
+2025-08-11 14:35:36,453 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:35:40,865 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:35:40,866 - INFO - Starting Company Summarizer
+2025-08-11 14:35:42,452 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:35:42,452 - INFO - Available worksheets:
+2025-08-11 14:35:42,771 - INFO -   - Sheet1
+2025-08-11 14:35:42,772 - INFO -   - Summaries
+2025-08-11 14:35:43,170 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:35:43,577 - INFO - Read 3 companies from sheet
+2025-08-11 14:35:43,578 - INFO - Sample companies: ['Apple Inc', 'Microsoft Corp', 'Google LLC']
+2025-08-11 14:35:43,578 - INFO - Starting to process 3 companies
+2025-08-11 14:35:43,579 - INFO - Processing 1/3: Apple Inc
+2025-08-11 14:35:44,335 - INFO - Retrieved web info for Apple Inc (487 chars)
+2025-08-11 14:35:52,942 - INFO - Generated summary for Apple Inc (input: 471 chars)
+2025-08-11 14:35:53,953 - INFO - Processing 2/3: Microsoft Corp
+2025-08-11 14:35:54,321 - INFO - Retrieved web info for Microsoft Corp (497 chars)
+2025-08-11 14:36:02,275 - INFO - Generated summary for Microsoft Corp (input: 486 chars)
+2025-08-11 14:36:03,291 - INFO - Processing 3/3: Google LLC
+2025-08-11 14:36:03,616 - INFO - Retrieved web info for Google LLC (174 chars)
+2025-08-11 14:36:08,156 - INFO - Generated summary for Google LLC (input: 198 chars)
+2025-08-11 14:36:12,660 - INFO - Written 3 summaries to sheet
+2025-08-11 14:36:12,661 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 14:37:20,860 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:37:21,270 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:37:21,270 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:37:21,680 - INFO -   - Sheet1
+2025-08-11 14:37:21,681 - INFO -   - Summaries
+2025-08-11 14:37:21,681 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:37:21,682 - INFO - Using CPU for model inference
+2025-08-11 14:37:21,683 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:37:26,517 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:37:26,517 - INFO - Starting Company Summarizer
+2025-08-11 14:37:27,973 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:37:27,974 - INFO - Available worksheets:
+2025-08-11 14:37:28,301 - INFO -   - Sheet1
+2025-08-11 14:37:28,302 - INFO -   - Summaries
+2025-08-11 14:37:28,637 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:37:29,051 - INFO - Read 3 companies from sheet
+2025-08-11 14:37:29,052 - INFO - Sample companies: ['Apple', 'Microsoft', 'Google']
+2025-08-11 14:37:29,052 - INFO - Starting to process 3 companies
+2025-08-11 14:37:29,054 - INFO - Processing 1/3: Apple
+2025-08-11 14:37:29,965 - INFO - Retrieved web info for Apple (479 chars)
+2025-08-11 14:37:37,741 - INFO - Generated summary for Apple (input: 459 chars)
+2025-08-11 14:37:38,750 - INFO - Processing 2/3: Microsoft
+2025-08-11 14:37:39,205 - INFO - Retrieved web info for Microsoft (487 chars)
+2025-08-11 14:37:46,862 - INFO - Generated summary for Microsoft (input: 471 chars)
+2025-08-11 14:37:47,873 - INFO - Processing 3/3: Google
+2025-08-11 14:37:48,162 - INFO - Retrieved web info for Google (170 chars)
+2025-08-11 14:37:53,258 - INFO - Generated summary for Google (input: 190 chars)
+2025-08-11 14:38:01,975 - INFO - Written 3 summaries to sheet
+2025-08-11 14:38:01,977 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 14:46:48,880 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:46:49,212 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:46:49,212 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:46:49,525 - INFO -   - Sheet1
+2025-08-11 14:46:49,526 - INFO -   - Summaries
+2025-08-11 14:46:49,526 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:46:49,527 - INFO - Using CPU for model inference
+2025-08-11 14:46:49,528 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:46:53,412 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:46:53,413 - INFO - Starting Company Summarizer
+2025-08-11 14:46:54,957 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:46:54,957 - INFO - Available worksheets:
+2025-08-11 14:46:55,267 - INFO -   - Sheet1
+2025-08-11 14:46:55,268 - INFO -   - Summaries
+2025-08-11 14:46:55,641 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:46:56,050 - INFO - Read 3 companies from sheet
+2025-08-11 14:46:56,051 - INFO - Sample companies: ['Apple', 'Microsoft', 'Google']
+2025-08-11 14:46:56,051 - INFO - Starting to process 3 companies
+2025-08-11 14:46:56,052 - INFO - Processing 1/3: Apple
+2025-08-11 14:46:56,971 - INFO - Retrieved web info for Apple (457 chars)
+2025-08-11 14:47:09,100 - INFO - Generated summary for Apple (input: 500 chars)
+2025-08-11 14:47:10,100 - INFO - Processing 2/3: Microsoft
+2025-08-11 14:47:10,902 - INFO - Retrieved web info for Microsoft (492 chars)
+2025-08-11 14:47:19,213 - INFO - Generated summary for Microsoft (input: 539 chars)
+2025-08-11 14:47:20,225 - INFO - Processing 3/3: Google
+2025-08-11 14:47:20,637 - INFO - Retrieved web info for Google (170 chars)
+2025-08-11 14:47:26,428 - INFO - Generated summary for Google (input: 190 chars)
+2025-08-11 14:47:30,970 - INFO - Written 3 summaries to sheet
+2025-08-11 14:47:30,971 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 14:51:32,948 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 14:51:33,457 - WARNING - Input sheet 'Companies' not found
+2025-08-11 14:51:33,458 - INFO - Available sheets in spreadsheet:
+2025-08-11 14:51:33,766 - INFO -   - Sheet1
+2025-08-11 14:51:33,767 - INFO -   - Summaries
+2025-08-11 14:51:33,768 - INFO - Google Sheets API initialized successfully
+2025-08-11 14:51:33,768 - INFO - Using CPU for model inference
+2025-08-11 14:51:33,769 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 14:51:38,359 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 14:51:38,359 - INFO - Starting Company Summarizer
+2025-08-11 14:51:40,116 - ERROR - Worksheet 'Companies' not found
+2025-08-11 14:51:40,133 - INFO - Available worksheets:
+2025-08-11 14:51:40,518 - INFO -   - Sheet1
+2025-08-11 14:51:40,519 - INFO -   - Summaries
+2025-08-11 14:51:40,933 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 14:51:41,340 - INFO - Read 6 companies from sheet
+2025-08-11 14:51:41,341 - INFO - Sample companies: ['Apple Inc.', 'Tesla', 'Honda']...
+2025-08-11 14:51:41,341 - INFO - Starting to process 6 companies
+2025-08-11 14:51:41,342 - INFO - Processing 1/6: Apple Inc.
+2025-08-11 14:51:41,709 - INFO - Retrieved web info for Apple Inc. (610 chars)
+2025-08-11 14:51:51,893 - INFO - Generated summary for Apple Inc. (input: 658 chars)
+2025-08-11 14:51:52,903 - INFO - Processing 2/6: Tesla
+2025-08-11 14:51:53,940 - INFO - Retrieved web info for Tesla (269 chars)
+2025-08-11 14:52:02,359 - INFO - Generated summary for Tesla (input: 300 chars)
+2025-08-11 14:52:03,368 - INFO - Processing 3/6: Honda
+2025-08-11 14:52:06,530 - INFO - Retrieved web info for Honda (158 chars)
+2025-08-11 14:52:11,826 - INFO - Generated summary for Honda (input: 178 chars)
+2025-08-11 14:52:12,840 - INFO - Processing 4/6: Suzuki
+2025-08-11 14:52:16,269 - INFO - Retrieved web info for Suzuki (86 chars)
+2025-08-11 14:52:25,307 - INFO - Generated summary for Suzuki (input: 106 chars)
+2025-08-11 14:52:26,316 - INFO - Processing 5/6: Toyota
+2025-08-11 14:52:27,819 - INFO - Retrieved web info for Toyota (152 chars)
+2025-08-11 14:52:33,197 - INFO - Generated summary for Toyota (input: 172 chars)
+2025-08-11 14:52:34,211 - INFO - Processing 6/6: Royal Enfield
+2025-08-11 14:52:34,941 - INFO - Retrieved web info for Royal Enfield (244 chars)
+2025-08-11 14:52:43,701 - INFO - Generated summary for Royal Enfield (input: 282 chars)
+2025-08-11 14:52:47,511 - INFO - Written 6 summaries to sheet
+2025-08-11 14:52:47,511 - INFO - Completed! Successfully processed 6/6 companies
+2025-08-11 15:10:25,223 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:10:25,573 - WARNING - Input sheet 'Companies' not found
+2025-08-11 15:10:25,574 - INFO - Available sheets in spreadsheet:
+2025-08-11 15:10:25,894 - INFO -   - Sheet1
+2025-08-11 15:10:25,895 - INFO -   - Summaries
+2025-08-11 15:10:25,895 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:10:25,896 - INFO - Using CPU for model inference
+2025-08-11 15:10:25,897 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:10:30,183 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:10:30,184 - INFO - Starting Company Summarizer
+2025-08-11 15:10:31,928 - ERROR - Worksheet 'Companies' not found
+2025-08-11 15:10:31,929 - INFO - Available worksheets:
+2025-08-11 15:10:32,408 - INFO -   - Sheet1
+2025-08-11 15:10:32,409 - INFO -   - Summaries
+2025-08-11 15:10:32,723 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 15:10:33,062 - INFO - Read 3 companies from sheet
+2025-08-11 15:10:33,063 - INFO - Sample companies: ['PT Pertamina', 'PT Telkom Indonesia', 'PT Indofood Sukses Makmur']
+2025-08-11 15:10:33,064 - INFO - Starting to process 3 companies
+2025-08-11 15:10:33,064 - INFO - Processing 1/3: PT Pertamina
+2025-08-11 15:10:36,918 - INFO - Using default template for PT Pertamina
+2025-08-11 15:10:46,186 - INFO - Generated summary for PT Pertamina (input: 261 chars)
+2025-08-11 15:10:47,191 - INFO - Processing 2/3: PT Telkom Indonesia
+2025-08-11 15:10:50,229 - INFO - Using Wikipedia info for PT Telkom Indonesia
+2025-08-11 15:11:00,092 - INFO - Generated summary for PT Telkom Indonesia (input: 631 chars)
+2025-08-11 15:11:01,097 - INFO - Processing 3/3: PT Indofood Sukses Makmur
+2025-08-11 15:11:02,905 - INFO - Using default template for PT Indofood Sukses Makmur
+2025-08-11 15:11:09,493 - INFO - Generated summary for PT Indofood Sukses Makmur (input: 287 chars)
+2025-08-11 15:11:13,355 - INFO - Written 3 summaries to sheet
+2025-08-11 15:11:13,356 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 15:12:46,976 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:12:47,379 - WARNING - Input sheet 'Companies' not found
+2025-08-11 15:12:47,380 - INFO - Available sheets in spreadsheet:
+2025-08-11 15:12:47,923 - INFO -   - Sheet1
+2025-08-11 15:12:47,923 - INFO -   - Summaries
+2025-08-11 15:12:47,924 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:12:47,924 - INFO - Using CPU for model inference
+2025-08-11 15:12:47,925 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:12:52,261 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:12:52,262 - INFO - Starting Company Summarizer
+2025-08-11 15:12:53,616 - ERROR - Worksheet 'Companies' not found
+2025-08-11 15:12:53,617 - INFO - Available worksheets:
+2025-08-11 15:12:54,028 - INFO -   - Sheet1
+2025-08-11 15:12:54,029 - INFO -   - Summaries
+2025-08-11 15:12:54,351 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 15:12:54,679 - INFO - Read 3 companies from sheet
+2025-08-11 15:12:54,680 - INFO - Sample companies: ['PT Pertamina (Persero)', 'PT Telkom Indonesia', 'Astra Group']
+2025-08-11 15:12:54,680 - INFO - Starting to process 3 companies
+2025-08-11 15:12:54,682 - INFO - Processing 1/3: PT Pertamina (Persero)
+2025-08-11 15:12:56,487 - INFO - Using default template for PT Pertamina (Persero)
+2025-08-11 15:13:05,088 - INFO - Generated summary for PT Pertamina (Persero) (input: 281 chars)
+2025-08-11 15:13:06,099 - INFO - Processing 2/3: PT Telkom Indonesia
+2025-08-11 15:13:06,493 - INFO - Using Wikipedia info for PT Telkom Indonesia
+2025-08-11 15:13:17,172 - INFO - Generated summary for PT Telkom Indonesia (input: 631 chars)
+2025-08-11 15:13:18,176 - INFO - Processing 3/3: Astra Group
+2025-08-11 15:13:31,717 - INFO - Using Wikipedia info for Astra Group
+2025-08-11 15:13:39,707 - INFO - Generated summary for Astra Group (input: 254 chars)
+2025-08-11 15:13:43,589 - INFO - Written 3 summaries to sheet
+2025-08-11 15:13:43,589 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 15:14:36,595 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:14:36,908 - WARNING - Input sheet 'Companies' not found
+2025-08-11 15:14:36,909 - INFO - Available sheets in spreadsheet:
+2025-08-11 15:14:37,257 - INFO -   - Sheet1
+2025-08-11 15:14:37,258 - INFO -   - Summaries
+2025-08-11 15:14:37,258 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:14:37,259 - INFO - Using CPU for model inference
+2025-08-11 15:14:37,259 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:14:41,947 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:14:41,948 - INFO - Starting Company Summarizer
+2025-08-11 15:14:43,491 - ERROR - Worksheet 'Companies' not found
+2025-08-11 15:14:43,492 - INFO - Available worksheets:
+2025-08-11 15:14:43,831 - INFO -   - Sheet1
+2025-08-11 15:14:43,832 - INFO -   - Summaries
+2025-08-11 15:14:44,348 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 15:14:44,682 - INFO - Read 3 companies from sheet
+2025-08-11 15:14:44,683 - INFO - Sample companies: ['Pertamina', 'PT Telkom Indonesia', 'Astra Group']
+2025-08-11 15:14:44,683 - INFO - Starting to process 3 companies
+2025-08-11 15:14:44,684 - INFO - Processing 1/3: Pertamina
+2025-08-11 15:14:45,444 - INFO - Using Wikipedia info for Pertamina
+2025-08-11 15:14:56,795 - INFO - Generated summary for Pertamina (input: 530 chars)
+2025-08-11 15:14:57,807 - INFO - Processing 2/3: PT Telkom Indonesia
+2025-08-11 15:14:58,026 - INFO - Using Wikipedia info for PT Telkom Indonesia
+2025-08-11 15:15:08,446 - INFO - Generated summary for PT Telkom Indonesia (input: 631 chars)
+2025-08-11 15:15:09,447 - INFO - Processing 3/3: Astra Group
+2025-08-11 15:15:24,461 - INFO - Using Wikipedia info for Astra Group
+2025-08-11 15:15:32,549 - INFO - Generated summary for Astra Group (input: 254 chars)
+2025-08-11 15:15:36,527 - INFO - Written 3 summaries to sheet
+2025-08-11 15:15:36,528 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 15:26:56,299 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:26:56,616 - WARNING - Input sheet 'Companies' not found
+2025-08-11 15:26:56,617 - INFO - Available sheets in spreadsheet:
+2025-08-11 15:26:56,939 - INFO -   - Sheet1
+2025-08-11 15:26:56,940 - INFO -   - Summaries
+2025-08-11 15:26:56,940 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:26:56,941 - INFO - Using CPU for model inference
+2025-08-11 15:26:56,942 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:26:59,945 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:26:59,945 - INFO - Starting Company Summarizer
+2025-08-11 15:27:01,299 - ERROR - Worksheet 'Companies' not found
+2025-08-11 15:27:01,300 - INFO - Available worksheets:
+2025-08-11 15:27:01,638 - INFO -   - Sheet1
+2025-08-11 15:27:01,639 - INFO -   - Summaries
+2025-08-11 15:27:01,987 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 15:27:02,330 - INFO - Read 3 companies from sheet
+2025-08-11 15:27:02,331 - INFO - Sample companies: ['Tesla', 'Apple Inc', 'Astra Group']
+2025-08-11 15:27:02,331 - INFO - Starting to process 3 companies
+2025-08-11 15:27:02,332 - INFO - Processing 1/3: Tesla
+2025-08-11 15:27:02,625 - INFO - Using Wikipedia info for Tesla
+2025-08-11 15:27:11,506 - INFO - Generated summary for Tesla (input: 300 chars)
+2025-08-11 15:27:12,508 - INFO - Processing 2/3: Apple Inc
+2025-08-11 15:27:13,702 - INFO - Using Wikipedia info for Apple Inc
+2025-08-11 15:27:21,435 - INFO - Generated summary for Apple Inc (input: 656 chars)
+2025-08-11 15:27:22,450 - INFO - Processing 3/3: Astra Group
+2025-08-11 15:27:36,764 - INFO - Using Wikipedia info for Astra Group
+2025-08-11 15:27:43,513 - INFO - Generated summary for Astra Group (input: 254 chars)
+2025-08-11 15:27:47,075 - INFO - Written 3 summaries to sheet
+2025-08-11 15:27:47,076 - INFO - Completed! Successfully processed 3/3 companies
+2025-08-11 15:32:45,089 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:32:45,416 - WARNING - Input sheet 'Companies' not found
+2025-08-11 15:32:45,416 - INFO - Available sheets in spreadsheet:
+2025-08-11 15:32:45,742 - INFO -   - Sheet1
+2025-08-11 15:32:45,743 - INFO -   - Summaries
+2025-08-11 15:32:45,743 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:32:45,744 - INFO - Using CPU for model inference
+2025-08-11 15:32:45,744 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:32:50,205 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:32:50,205 - INFO - Starting Company Summarizer
+2025-08-11 15:32:51,873 - ERROR - Worksheet 'Companies' not found
+2025-08-11 15:32:51,874 - INFO - Available worksheets:
+2025-08-11 15:32:52,198 - INFO -   - Sheet1
+2025-08-11 15:32:52,199 - INFO -   - Summaries
+2025-08-11 15:32:52,526 - INFO - Using first worksheet as fallback: Sheet1
+2025-08-11 15:32:52,873 - INFO - Read 9 companies from sheet
+2025-08-11 15:32:52,874 - INFO - Sample companies: ['Honda', 'Apple Inc', 'Google']...
+2025-08-11 15:32:52,874 - INFO - Starting to process 9 companies
+2025-08-11 15:32:52,875 - INFO - Processing 1/9: Honda
+2025-08-11 15:32:55,134 - INFO - Using Wikipedia info for Honda
+2025-08-11 15:32:59,197 - INFO - Generated summary for Honda (input: 178 chars)
+2025-08-11 15:33:00,206 - INFO - Processing 2/9: Apple Inc
+2025-08-11 15:33:01,347 - INFO - Using Wikipedia info for Apple Inc
+2025-08-11 15:33:08,971 - INFO - Generated summary for Apple Inc (input: 656 chars)
+2025-08-11 15:33:09,983 - INFO - Processing 3/9: Google
+2025-08-11 15:33:10,523 - INFO - Using website info for Google
+2025-08-11 15:33:14,762 - INFO - Generated summary for Google (input: 190 chars)
+2025-08-11 15:33:15,767 - INFO - Processing 4/9: Ducati
+2025-08-11 15:33:16,904 - INFO - Using Wikipedia info for Ducati
+2025-08-11 15:33:21,038 - INFO - Generated summary for Ducati (input: 135 chars)
+2025-08-11 15:33:22,040 - INFO - Processing 5/9: Chevron
+2025-08-11 15:33:24,767 - INFO - Using website info for Chevron
+2025-08-11 15:33:28,598 - INFO - Generated summary for Chevron (input: 199 chars)
+2025-08-11 15:33:29,613 - INFO - Processing 6/9: Microsoft
+2025-08-11 15:33:30,649 - INFO - Using Wikipedia info for Microsoft
+2025-08-11 15:33:36,889 - INFO - Generated summary for Microsoft (input: 539 chars)
+2025-08-11 15:33:37,892 - INFO - Processing 7/9: IBM
+2025-08-11 15:33:38,709 - INFO - Using website info for IBM
+2025-08-11 15:33:46,534 - INFO - Generated summary for IBM (input: 208 chars)
+2025-08-11 15:33:47,546 - INFO - Processing 8/9: Oracle
+2025-08-11 15:33:49,450 - INFO - Using Wikipedia info for Oracle
+2025-08-11 15:33:56,857 - INFO - Generated summary for Oracle (input: 272 chars)
+2025-08-11 15:33:57,868 - INFO - Processing 9/9: Starbucks
+2025-08-11 15:33:59,395 - INFO - Using website info for Starbucks
+2025-08-11 15:34:03,193 - INFO - Generated summary for Starbucks (input: 153 chars)
+2025-08-11 15:34:06,887 - INFO - Written 9 summaries to sheet
+2025-08-11 15:34:06,887 - INFO - Completed! Successfully processed 9/9 companies
+2025-08-11 15:42:36,466 - INFO - Successfully connected to spreadsheet: Company List
+2025-08-11 15:42:36,786 - INFO - Found input sheet: Companies
+2025-08-11 15:42:36,786 - INFO - Google Sheets API initialized successfully
+2025-08-11 15:42:36,787 - INFO - Using CPU for model inference
+2025-08-11 15:42:36,787 - INFO - Attempting to load model: facebook/bart-large-cnn
+2025-08-11 15:42:40,001 - INFO - Successfully loaded model: facebook/bart-large-cnn
+2025-08-11 15:42:40,001 - INFO - Starting Company Summarizer
+2025-08-11 15:42:41,703 - INFO - Read 10 companies from sheet
+2025-08-11 15:42:41,704 - INFO - Sample companies: ['Honda', 'Apple Inc', 'Google LLC']...
+2025-08-11 15:42:41,704 - INFO - Starting to process 10 companies
+2025-08-11 15:42:41,705 - INFO - Processing 1/10: Honda
+2025-08-11 15:42:43,109 - INFO - Using Wikipedia info for Honda
+2025-08-11 15:42:47,946 - INFO - Generated summary for Honda (input: 178 chars)
+2025-08-11 15:42:48,956 - INFO - Processing 2/10: Apple Inc
+2025-08-11 15:42:49,524 - INFO - Using Wikipedia info for Apple Inc
+2025-08-11 15:43:00,603 - INFO - Generated summary for Apple Inc (input: 656 chars)
+2025-08-11 15:43:01,611 - INFO - Processing 3/10: Google LLC
+2025-08-11 15:43:01,811 - INFO - Using website info for Google LLC
+2025-08-11 15:43:06,318 - INFO - Generated summary for Google LLC (input: 198 chars)
+2025-08-11 15:43:07,324 - INFO - Processing 4/10: Red Hat
+2025-08-11 15:43:08,137 - INFO - Using website info for Red Hat
+2025-08-11 15:43:12,837 - INFO - Generated summary for Red Hat (input: 195 chars)
+2025-08-11 15:43:13,844 - INFO - Processing 5/10: Chevron
+2025-08-11 15:43:14,154 - INFO - Using website info for Chevron
+2025-08-11 15:43:18,022 - INFO - Generated summary for Chevron (input: 199 chars)
+2025-08-11 15:43:19,034 - INFO - Processing 6/10: Microsoft
+2025-08-11 15:43:19,489 - INFO - Using Wikipedia info for Microsoft
+2025-08-11 15:43:25,833 - INFO - Generated summary for Microsoft (input: 539 chars)
+2025-08-11 15:43:26,843 - INFO - Processing 7/10: Amazon
+2025-08-11 15:43:28,292 - INFO - Using Wikipedia info for Amazon
+2025-08-11 15:43:34,743 - INFO - Generated summary for Amazon (input: 282 chars)
+2025-08-11 15:43:35,758 - INFO - Processing 8/10: Samsung Electronics
+2025-08-11 15:43:36,849 - INFO - Using Wikipedia info for Samsung Electronics
+2025-08-11 15:43:45,033 - INFO - Generated summary for Samsung Electronics (input: 513 chars)
+2025-08-11 15:43:46,037 - INFO - Processing 9/10: Toyota
+2025-08-11 15:43:46,657 - INFO - Using website info for Toyota
+2025-08-11 15:43:51,082 - INFO - Generated summary for Toyota (input: 172 chars)
+2025-08-11 15:43:52,086 - INFO - Processing 10/10: Unilever
+2025-08-11 15:43:53,246 - INFO - Using Wikipedia info for Unilever
+2025-08-11 15:44:00,000 - INFO - Generated summary for Unilever (input: 288 chars)
+2025-08-11 15:44:03,741 - INFO - Written 10 summaries to sheet
+2025-08-11 15:44:03,741 - INFO - Completed! Successfully processed 10/10 companies
